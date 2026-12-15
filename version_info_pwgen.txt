@@ -1,0 +1,27 @@
+VSVersionInfo(
+  ffi=FixedFileInfo(
+    filevers=(10, 26, 0, 0),
+    prodvers=(10, 26, 0, 0),
+    mask=0x3f,
+    flags=0x0,
+    OS=0x40004,
+    fileType=0x1,
+    subtype=0x0,
+    date=(0, 0)
+  ),
+  kids=[
+    StringFileInfo(
+      [
+        StringTable(
+          '040904B0',
+          [StringStruct('CompanyName', 'local'),
+           StringStruct('FileDescription', 'PWGEN DIC 10.26 - Generador de contrasenas y frases'),
+           StringStruct('FileVersion', '10.26.0.0'),
+           StringStruct('InternalName', 'PWGEN_DIC_1026'),
+           StringStruct('OriginalFilename', 'PWGEN_DIC_1026.exe'),
+           StringStruct('ProductName', 'PWGEN DIC 10.26'),
+           StringStruct('ProductVersion', '10.26.0.0')])
+      ]),
+    VarFileInfo([VarStruct('Translation', [1033, 1200])])
+  ]
+)
