@@ -1,0 +1,22 @@
+# Artefactos de PyInstaller
+build/
+dist/
+*.spec.bak
+
+# Ejecutables generados
+*.exe
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.venv/
+venv/
+env/
+
+# Editores / sistema
+.vscode/
+.idea/
+Thumbs.db
+desktop.ini
+.DS_Store
